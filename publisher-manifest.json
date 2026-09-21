@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f01d45670f57040dd12e766f",
+  "owner": "wbafwstcc",
+  "repo": "page-eab4ba6ddbd1db8fe2fb365d",
+  "title": "辣条",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eab4ba6ddbd1db8fe2fb365d",
+      "a": "辣条",
+      "b": "2027官方最新地址导航",
+      "entity": "辣条",
+      "brand": "辣条",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a76f735e23d7edf5d74107d47d8bde664efaf536c99a12cef4a32b55de7a13d8",
+      "content": {
+        "primary_entity": "辣条",
+        "keyword1": "辣条",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择订阅客户端，不同平台配置入口各有差异。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选择适合的套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，配置更省心",
+          "AI_DESCRIPTION": "，以套餐周期与设备数量为核心维度，把基础版、旗舰版、团队版放在一起对比，帮助使用者按实际流量需求挑选合适的订阅方案。基础版每月 100GB 流量、支持 3 台设备，适合手机与平板轻量使用；旗舰版每月 300GB 流量、支持 5 台设备，并配有 IPLC 专线节点用于游戏加速；团队版每月 1000GB 流量、支持 20 台设备，适合多人协作与多终端同时在线。",
+          "AI_FEATURES_INTRO": "围绕套餐、设备与订阅周期快速判断。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 与 3 台设备，旗舰版 300GB 与 5 台设备，团队版 1000GB 与 20 台设备，按终端数量对应选择。",
+          "AI_FEATURE_TEXT_2": "月付灵活，年付更划算；基础版按年 ¥150，旗舰版 ¥350，团队版 ¥850。",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线节点用于游戏加速，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "套餐与设备匹配",
+          "AI_FEATURE_TITLE_2": "订阅周期选择",
+          "AI_FEATURE_TITLE_3": "节点类型差异",
+          "AI_GUIDE_INTRO": "从套餐确认到订阅导入，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "辣条聚焦设备选择、订阅配置与套餐对比，提供基础版、旗舰版与团队版三档方案。按流量、设备数量和节点类型挑选，再依客户端文档导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "设备数量决定合适档位",
+          "AI_HIGHLIGHT_3": "旗舰版含专线游戏节点",
+          "AI_PLANS_INTRO": "对比月付与年付价格、流量额度、设备上限和节点类型，选出匹配自身使用强度的方案。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按日常流量与常在线设备数量，在基础版、旗舰版、团队版中确认合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、节点类型与系统适配要求，确认终端满足条件。",
+          "AI_STEP_TEXT_3": "依客户端文档导入订阅信息，完成连接配置后即可在已授权设备上使用。",
+          "AI_STEP_TITLE_1": "确认套餐需求",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "辣条订阅配置指引",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "辣条套餐的流量是否按月重置？",
+          "AI_FAQ_ANSWER_1": "套餐流量按订阅周期计算，月付方案每周期重置一次，年付方案在年度周期内分配使用。当前套餐分别提供每月 100GB、300GB 和 1000GB 流量。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出设备数量会导致新设备无法连接，可升级套餐或关闭其他设备。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "IPLC 专线为游戏和实时交互场景优化，可降低部分线路的抖动与延迟。同时该版本提供全节点原生流媒体解锁，适合日常影音和游戏需求。",
+          "AI_FAQ_QUESTION_4": "年付比月付能省多少？",
+          "AI_FAQ_ANSWER_4": "年付价格大约是十个月的月付费用。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。长期使用者选择年付可降低单月成本。",
+          "AI_FAQ_QUESTION_5": "客户端配置遇到问题怎么办？",
+          "AI_FAQ_ANSWER_5": "先确认设备系统与客户端版本，再按对应教程重新导入订阅信息。旗舰版和团队版提供工单与客户经理支持，可提交具体错误信息获得协助。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jh3h.cn",
+    "host": "jh3h.cn"
+  },
+  "file_hashes": {
+    "index.html": "312ae48958879d208db1b7b62ec773f5f3dec1d9557fb7c4a6cd072bb889bfe1",
+    "sitemap.xml": "3fe992864c217af474dcfbd1900de277b6af3adf600109a4785ce74833b925c3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0afda1b15dbd5e4c843cfec01566f1cc37b23499c68436891cd48dcdd32696ca",
+    "robots.txt": "f4bc49e7041111d15e5c0171e39fb52ead8e38e3157006061c9d17a63865d5e2",
+    "a1f40e5ddcf1c6c7afbfb63a0c533ff9.txt": "3f28284ddbf6f3eacb0d745ab0807800d1af884f251e774d2766a5f15400aea5"
+  },
+  "revision": "3ad7660acb97d2b8bae2b2a7fb7229f0a6d8e52b8fa296408ad4461419021827"
+}
